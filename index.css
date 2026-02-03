@@ -1,0 +1,76 @@
+body {
+    background: linear-gradient(120deg, pink 0%, navy 100%);
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+h1 {
+    color: pink;
+    margin-top: 20px;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+input[type="button"], button {
+    background: navy;
+    color: pink;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin: 10px 5px;
+    font-size: 1rem;
+    transition: background 0.3s, color 0.3s;
+    cursor: pointer;
+}
+
+input[type="button"]:hover, button:hover {
+    background: pink;
+    color: navy;
+}
+
+input[type="text"] {
+    display: block;
+    margin: 0 auto 10px auto;  
+    padding: 4px 8px;          
+    border: 1px solid navy;
+    border-radius: 4px;
+    font-size: 0.8rem;        
+    background: rgba(255,192,203,0.3); 
+    width: 200px;             
+    box-sizing: border-box;
+    color: navy;
+}
+
+#output {
+    font-size: 1.2rem;
+    color: navy;
+    margin: 15px 0;
+    padding: 8px 16px;
+    background: rgba(255, 192, 203, 0.375); 
+    border-radius: 5px;
+    min-height: 24px;
+}
+
+#hangText {
+    margin: 30px auto;
+    font-size: 1.3rem;
+    color: navy;
+    background: pink;
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px 0 rgba(25,25,112,0.25); 
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+#hangText:hover {
+    color: pink;
+    background: navy;
+}
